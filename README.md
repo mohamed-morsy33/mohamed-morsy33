@@ -8,8 +8,8 @@
 
 ## about me
 
-- I do research in **physics-informed machine learning**
-- Into **coding, math and physics**, mostly where the three overlap
+- I do research in physics-informed machine learning
+- I like coding, math and physics, mostly where the three overlap
 - I like reading books and papers
 - I use Arch btw (a bit less than I used to)
 
